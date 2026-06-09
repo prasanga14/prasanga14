@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Prasanga 👋
 
-<!--
-**prasanga14/prasanga14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer focused on building reliable APIs and backend systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- NestJS
+- TypeScript
+- Node.js
+- PostgreSQL
+- TypeORM
+- JWT Authentication
+- Swagger
+
+---
+
+## Currently Learning
+
+- Redis
+- RabbitMQ
+- System Design
+- Docker
+- Logging & Observability
+
+---
+
+## Focus
+
+Building backend systems, improving architecture understanding, and writing clean, scalable code.
+
+---
+
+## GitHub
+
+Sharing learning progress and backend experiments here.
